@@ -1,0 +1,11 @@
+README.md
+setup.py
+src/producer_consumer/__init__.py
+src/producer_consumer/metrics.py
+src/producer_consumer/producer_consumer.py
+src/producer_consumer.egg-info/PKG-INFO
+src/producer_consumer.egg-info/SOURCES.txt
+src/producer_consumer.egg-info/dependency_links.txt
+src/producer_consumer.egg-info/requires.txt
+src/producer_consumer.egg-info/top_level.txt
+tests/test_producer_consumer.py

@@ -1,0 +1,10 @@
+Metadata-Version: 2.1
+Name: producer-consumer
+Version: 1.0.0
+Summary: Production-ready producer-consumer pattern implementation
+Author: Ishaan Bhargava
+Keywords: threading concurrency producer-consumer pattern queue
+Requires-Python: >=3.7
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+Requires-Dist: pytest-cov>=4.0.0; extra == "dev"
