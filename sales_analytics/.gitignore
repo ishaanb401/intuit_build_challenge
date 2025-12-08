@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Test cache
+.pytest_cache/
+
+# Output files
+output/*.json
+
+# Jupyter / editor files
+.ipynb_checkpoints/
+*.swp
+*.swo
+*.DS_Store
+
+# VSCode
+.vscode/

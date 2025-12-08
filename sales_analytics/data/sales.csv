@@ -1,0 +1,6 @@
+date,region,salesperson,product,units,unit_price
+2025-01-12,West,Alice,Laptop,3,800
+2025-01-13,East,Bob,Keyboard,5,40
+2025-01-14,West,Charlie,Mouse,10,25
+2025-01-15,South,Alice,Monitor,2,120
+2025-01-16,North,Diana,Laptop,1,850
